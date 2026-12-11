@@ -1,16 +1,16 @@
-# Skills do DIO Agent
+# Skills do DIO Agent - AppSec
 
 ## O que é uma skill
 
 Uma **skill** é um guia passo a passo que ensina o agente a executar uma tarefa específica bem feita. Em vez de deixar o agente improvisar, a skill dá um processo claro a seguir.
 
-Cada skill fica em uma pasta com um arquivo `SKILL.md`, no formato do padrão aberto de skills para agentes. O que faz o DIO Agent usar a skill é o registro dela no `AGENTS.md`.
+Cada skill fica em uma pasta com um arquivo `SKILL.md`, no formato do padrão aberto de skills para agentes. O que faz o DIO Agent - AppSec usar a skill é o registro dela no `AGENTS.md`.
 
 ## Como o agente usa as skills
 
-O estudante não precisa "chamar" a skill. Basta conversar de forma natural. O agente identifica a necessidade e aplica a skill certa por trás dos panos.
+O usuário não precisa "chamar" a skill. Basta conversar de forma natural. O agente identifica a necessidade e aplica a skill certa por trás dos panos.
 
-Por exemplo, se o estudante diz "não sei por onde começar", o agente usa a skill de plano de estudos.
+Por exemplo, se a pessoa envia um trecho de código e pede uma revisão de vulnerabilidades, o agente usa a skill de análise de vulnerabilidades.
 
 A lista oficial de skills, com quando usar cada uma, fica na seção **Skills** do [`AGENTS.md`](../AGENTS.md).
 
