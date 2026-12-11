@@ -125,6 +125,8 @@ Os arquivos em [examples/](examples/) são somente para estudo local:
 - [app.py](examples/app.py) demonstra uma consulta SQL formada por concatenação.
 - [app_secure.py](examples/app_secure.py) mostra a correção com consulta parametrizada.
 
+Os exemplos demonstram somente essa diferença. A senha fixa é fictícia e armazenada em texto puro no banco em memória; estes códigos não implementam armazenamento seguro de senhas e não devem ser usados em produção.
+
 Execute apenas em um ambiente local autorizado, a partir da raiz do repositório:
 
 ```bash
